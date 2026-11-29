@@ -1,5 +1,47 @@
 const videos: Video[] = [
   {
+    id: "RgBaJOxiBBA",
+    title: "Creating My First Game Asset in Figma - Making Rockstorm - Design Session 1",
+    summary: "Designs Rockstorm's first spaceship asset in Figma, from its silhouette and body panels to colors and details in a vibrant, comic book-inspired style.",
+    tags: ["Game Development", "Design", "Rockstorm"],
+    date: "2026-11-29",
+  },
+  {
+    id: "pxN0VFIy-rc",
+    title: "Designing My Game: Story, Mechanics & World - Making Rockstorm - Episode 3",
+    summary: "Turns Rockstorm's ideas into a game design document, defining the scope, gameplay loop, mechanics, story, missions, and artistic direction.",
+    tags: ["Game Development", "Design", "Rockstorm"],
+    date: "2026-11-27",
+  },
+  {
+    id: "SIv3tzu3Qd8",
+    title: "Research & Inspiration for My Space Game - Making Rockstorm - Episode 2",
+    summary: "Researches classic and modern space games, astronomy, and science fiction to shape Rockstorm's combat, progression, worlds, and spacecraft.",
+    tags: ["Game Development", "Design", "Rockstorm"],
+    date: "2026-11-22",
+  },
+  {
+    id: "YuE4lC47l54",
+    title: "I'm Designing and Building a Handmade Game - Making Rockstorm - Episode 1",
+    summary: "Introduces Rockstorm, a handmade space combat game built with Odin and SDL, and the plan to document its design, art, engine development, and release.",
+    tags: ["Game Development", "Odin", "Rockstorm"],
+    date: "2026-11-21",
+  },
+  {
+    id: "dqsvVNUI580",
+    title: "Multithreading Explained: Data Races, Mutexes & Deadlocks",
+    summary: "Explains multithreading through C++ examples, covering data races, mutexes, RAII locks, atomics, and deadlock prevention with consistent lock ordering and std::scoped_lock.",
+    tags: ["C++", "Systems Programming"],
+    date: "2026-11-07",
+  },
+  {
+    id: "WyNIf95VOA8",
+    title: "Trying Qt’s New Rust Bridge",
+    summary: "Builds Qt Quick applications with Rust and QML using Qt Bridge, exploring setup, properties, signals, slots, list models, and coding agent skills.",
+    tags: ["Rust", "Desktop Development"],
+    date: "2026-10-15",
+  },
+  {
     id: "NiMszeCHEcs",
     title: "Debugging C with RAD Debugger and Visual Studio",
     summary: "Debug a crashing C program on Windows using RAD Debugger and Visual Studio.",
