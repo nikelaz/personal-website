@@ -1,15 +1,19 @@
 import { clsx } from "clsx";
 
 type TagProps = Readonly<{
-  color?: 'blue' | 'green';
+  color?: TagColor;
 }> & ChildrenProps;
 
-const resolveColor = (color?: 'blue' | 'green') => {
+export type TagColor = 'blue' | 'green' | 'amber';
+
+const resolveColor = (color?: TagColor) => {
   switch (color) {
+    case 'amber':
+      return 'bg-amber-700 text-white';
     case 'blue':
-      return 'bg-blue-700/40';
+      return 'bg-blue-700 text-white';
     case 'green':
-      return 'bg-green-700/40';
+      return 'bg-green-700 text-white';
     default:
       return 'bg-neutral-300/60 dark:bg-neutral-600/40';
   }

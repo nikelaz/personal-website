@@ -1,0 +1,45 @@
+// Each entry references a video in src/data/videos.ts by id; the date, summary
+// and thumbnail come from there.
+//
+// Downloads: put files under public/series/rockstorm/<entry-slug>/ and link
+// them with a root-relative href. "assets" downloads are listed under Assets,
+// "code" downloads under Code Snapshot, e.g.
+//   { kind: "assets", label: "Day 1 assets", href: "/series/rockstorm/development-session-1/day-1-assets.zip", size: "12 MB" },
+//   { kind: "code", label: "Source code (.zip)", href: "/series/rockstorm/development-session-1/source.zip", size: "2 MB" },
+const rockstorm: Series = {
+  slug: "rockstorm",
+  name: "Making Rockstorm",
+  shortDescription: "Designing and building a handmade space combat game from scratch with Odin and SDL.",
+  description: [
+    "Rockstorm is a handmade space combat game that I'm designing and building from scratch with Odin and SDL. The series documents the whole process across three tracks.",
+    "The Main Series is short dev logs that summarize progress. Design Sessions are long-form recordings of drawing and designing the game's assets. Development Sessions are long-form recordings of writing the game's code.",
+  ],
+  entries: [
+    {
+      track: "episode",
+      number: 1,
+      title: "I'm Designing and Building a Handmade Game",
+      videoId: "YuE4lC47l54",
+    },
+    {
+      track: "episode",
+      number: 2,
+      title: "Research & Inspiration for My Space Game",
+      videoId: "SIv3tzu3Qd8",
+    },
+    {
+      track: "episode",
+      number: 3,
+      title: "Designing My Game: Story, Mechanics & World",
+      videoId: "pxN0VFIy-rc",
+    },
+    {
+      track: "design-session",
+      number: 1,
+      title: "Creating My First Game Asset in Figma",
+      videoId: "RgBaJOxiBBA",
+    },
+  ],
+};
+
+export default rockstorm;

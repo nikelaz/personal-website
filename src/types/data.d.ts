@@ -68,3 +68,32 @@ type Project = {
   relatedVideos?: string[];
   ogImage?: string;
 };
+
+type SeriesTrack =
+  | "episode"
+  | "design-session"
+  | "development-session";
+
+type SeriesDownload = {
+  kind: "assets" | "code";
+  label: string;
+  href: string;
+  size?: string;
+};
+
+type SeriesEntry = {
+  track: SeriesTrack;
+  number: number;
+  title: string;
+  videoId: string;
+  notes?: string[];
+  downloads?: SeriesDownload[];
+};
+
+type Series = {
+  slug: string;
+  name: string;
+  shortDescription: string;
+  description: string[];
+  entries: SeriesEntry[];
+};
