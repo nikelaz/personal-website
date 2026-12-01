@@ -3,7 +3,7 @@
 //
 // Downloads: put files under public/series/rockstorm/<entry-slug>/ and link
 // them with a root-relative href. "assets" downloads are listed under Assets,
-// "code" downloads under Code Snapshot, e.g.
+// "code" downloads under Source Code, e.g.
 //   { kind: "assets", label: "Day 1 assets", href: "/series/rockstorm/development-session-1/day-1-assets.zip", size: "12 MB" },
 //   { kind: "code", label: "Source code (.zip)", href: "/series/rockstorm/development-session-1/source.zip", size: "2 MB" },
 const rockstorm: Series = {
@@ -44,6 +44,9 @@ const rockstorm: Series = {
       number: 1,
       title: "SDL Window, Renderer and Basic Application Layer",
       videoId: "1r1ChL56ahc",
+      downloads: [
+        { kind: "code", label: "Dev Session 1 source code (.zip)", href: "/series/rockstorm/development-session-1/rockstorm-dev-session-1.zip", size: "3 KB" },
+      ],
     },
   ],
 };

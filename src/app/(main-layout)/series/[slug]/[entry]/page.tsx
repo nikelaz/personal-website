@@ -169,7 +169,7 @@ const SeriesEntryPage = async (props: SeriesEntryPageProps) => {
 
         {codeDownloads.length ? (
           <section className="flex flex-col gap-3">
-            <h2 className="mb-0">Code Snapshot</h2>
+            <h2 className="mb-0">Source Code</h2>
             <p className="text-sm">The game&apos;s source code as it was at the end of this session.</p>
             <div className="flex items-center gap-3 flex-wrap">
               {codeDownloads.map((download) => (
