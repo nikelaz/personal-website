@@ -92,7 +92,7 @@ const Home = () => {
             {articles.slice(0, 3).map((article) => (
               <Card key={article.slug}>
                 <Card.Content>
-                  <div className="flex items-center gap-2">
+                  <div className="flex items-center gap-2 flex-wrap">
                     {article.tags.map(tag => (
                       <Tag key={tag}>{tag}</Tag>
                     ))}

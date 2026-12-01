@@ -21,7 +21,7 @@ const resolveColor = (color?: TagColor) => {
 
 const Tag = (props: TagProps) => {
   return (
-    <div className={clsx("text-xs text-nautral-900 black:text-white font-medium leading-none rounded-full py-1 px-2 w-fit", resolveColor(props.color))}>
+    <div className={clsx("text-xs text-nautral-900 black:text-white font-medium leading-none whitespace-nowrap rounded-full py-1 px-2 w-fit", resolveColor(props.color))}>
       {props.children}
     </div>
   );

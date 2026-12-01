@@ -39,6 +39,12 @@ const rockstorm: Series = {
       title: "Creating My First Game Asset in Figma",
       videoId: "RgBaJOxiBBA",
     },
+    {
+      track: "development-session",
+      number: 1,
+      title: "SDL Window, Renderer and Basic Application Layer",
+      videoId: "1r1ChL56ahc",
+    },
   ],
 };
 
