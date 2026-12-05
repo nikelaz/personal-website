@@ -48,6 +48,15 @@ const rockstorm: Series = {
         { kind: "code", label: "Dev Session 1 source code (.zip)", href: "/series/rockstorm/development-session-1/rockstorm-dev-session-1.zip", size: "3 KB" },
       ],
     },
+    {
+      track: "development-session",
+      number: 2,
+      title: "Building a Platform Input System",
+      videoId: "i6c9oPmxQoM",
+      downloads: [
+        { kind: "code", label: "Dev Session 2 source code (.zip)", href: "/series/rockstorm/development-session-2/rockstorm-dev-session-2.zip", size: "4 KB" },
+      ],
+    },
   ],
 };
 

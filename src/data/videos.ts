@@ -1,5 +1,12 @@
 const videos: Video[] = [
   {
+    id: "i6c9oPmxQoM",
+    title: "Building a Platform Input System",
+    summary: "Builds Rockstorm's platform input layer in Odin and SDL3, tracking keyboard state and handling window events while keeping game logic independent of SDL.",
+    tags: ["Game Dev", "Making Rockstorm", "Dev Session 2"],
+    date: "2026-12-05",
+  },
+  {
     id: "1r1ChL56ahc",
     title: "SDL Window, Renderer and Basic Application Layer",
     summary: "Starts Rockstorm's engine code in Odin, setting up an SDL window and renderer and a basic application layer.",
