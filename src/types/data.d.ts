@@ -97,3 +97,15 @@ type Series = {
   description: string[];
   entries: SeriesEntry[];
 };
+
+type Talk = {
+  slug: string;
+  id: string;
+  title: string;
+  summary: string;
+  description?: string[];
+  keywords?: string[];
+  event?: string;
+  date?: string;
+  tags?: string[];
+};

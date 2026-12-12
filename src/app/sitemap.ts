@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next'
 import articles from '@/data/articles'
 import projects from '@/data/projects'
+import talks from '@/data/talks'
 import series, { getSeriesEntries } from '@/data/series'
 
 // Add this export to force static generation
@@ -33,6 +34,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${baseUrl}/videos`,
       lastModified: new Date(),
       changeFrequency: 'weekly' as const,
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/talks`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
       priority: 0.8,
     },
     {
@@ -77,6 +84,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }))
 
+  // Talk pages
+  const talkPages = talks.map((talk) => ({
+    url: `${baseUrl}/talks/${talk.slug}`,
+    lastModified: talk.date ? new Date(talk.date) : new Date(),
+    changeFrequency: 'monthly' as const,
+    priority: 0.7,
+  }))
+
   // Series pages
   const seriesPages = series.flatMap((item) => [
     {
@@ -93,5 +108,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   ])
 
-  return [...staticPages, ...articlePages, ...projectPages, ...seriesPages]
+  return [...staticPages, ...articlePages, ...projectPages, ...talkPages, ...seriesPages]
 }
