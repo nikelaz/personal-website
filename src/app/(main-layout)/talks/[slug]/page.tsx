@@ -38,21 +38,12 @@ export const generateMetadata = async (props: TalkPageProps): Promise<Metadata> 
       siteName: "Nikola Lazarov",
       locale: "en_US",
       description: talk.summary,
-      type: "video.other",
-      ...(talk.date ? { releaseDate: talk.date } : {}),
-      videos: [
-        {
-          url: `https://www.youtube.com/embed/${talk.id}`,
-          secureUrl: `https://www.youtube.com/embed/${talk.id}`,
-          type: "text/html",
-          width: 1280,
-          height: 720,
-        },
-      ],
+      type: "article",
+      ...(talk.date ? { publishedTime: talk.date } : {}),
       url: `https://nikolalazarov.com/talks/${talk.slug}`,
       images: [
         {
-          url: `https://i3.ytimg.com/vi/${talk.id}/maxresdefault.jpg`,
+          url: talk.ogImage ? `https://nikolalazarov.com/${talk.ogImage}` : `https://i3.ytimg.com/vi/${talk.id}/maxresdefault.jpg`,
           width: 1280,
           height: 720,
           alt: `${talk.title} video thumbnail`,

@@ -105,6 +105,7 @@ type Talk = {
   summary: string;
   description?: string[];
   keywords?: string[];
+  ogImage?: string;
   event?: string;
   date?: string;
   tags?: string[];

@@ -9,6 +9,7 @@ const talks: Talk[] = [
       "It walks through a migration story and explains the trade-offs this approach makes compared to conventional ones, so you can judge when it's worth it for your own projects.",
     ],
     keywords: ["cross-platform UI", "cross-platform development", "native UI", "no frameworks", "software architecture", "conference talk", "Nikola Lazarov"],
+    ogImage: "talks/escaping-the-cross-platform-trap-og.jpg",
     event: "Challenge Accepted Events",
     tags: ["Conference Talk"],
   },
