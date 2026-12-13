@@ -57,6 +57,15 @@ const rockstorm: Series = {
         { kind: "code", label: "Dev Session 2 source code (.zip)", href: "/series/rockstorm/development-session-2/rockstorm-dev-session-2.zip", size: "4 KB" },
       ],
     },
+    {
+      track: "development-session",
+      number: 3,
+      title: "Building a Game Input System and Key Bindings",
+      videoId: "phmJ1a14lKE",
+      downloads: [
+        { kind: "code", label: "Dev Session 3 source code (.zip)", href: "/series/rockstorm/development-session-3/rockstorm-dev-session-3.zip", size: "5 KB" },
+      ],
+    },
   ],
 };
 

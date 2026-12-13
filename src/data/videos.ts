@@ -1,5 +1,12 @@
 const videos: Video[] = [
   {
+    id: "phmJ1a14lKE",
+    title: "Building a Game Input System and Key Bindings",
+    summary: "Builds Rockstorm's game input layer in Odin, mapping platform keyboard input to actions for accelerating and turning.",
+    tags: ["Game Dev", "Making Rockstorm", "Dev Session 3"],
+    date: "2026-12-13",
+  },
+  {
     id: "i6c9oPmxQoM",
     title: "Building a Platform Input System",
     summary: "Builds Rockstorm's platform input layer in Odin and SDL3, tracking keyboard state and handling window events while keeping game logic independent of SDL.",
