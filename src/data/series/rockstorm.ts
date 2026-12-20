@@ -66,6 +66,15 @@ const rockstorm: Series = {
         { kind: "code", label: "Dev Session 3 source code (.zip)", href: "/series/rockstorm/development-session-3/rockstorm-dev-session-3.zip", size: "5 KB" },
       ],
     },
+    {
+      track: "development-session",
+      number: 4,
+      title: "Abstracting SDL: Platform and Renderer Layers",
+      videoId: "cUdJcBb81-o",
+      downloads: [
+        { kind: "code", label: "Dev Session 4 source code (.zip)", href: "/series/rockstorm/development-session-4/rockstorm-dev-session-4.zip", size: "9 KB" },
+      ],
+    },
   ],
 };
 
