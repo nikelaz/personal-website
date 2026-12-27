@@ -86,6 +86,9 @@ const rockstorm: Series = {
       number: 5,
       title: "Building a Game Audio System with SDL_mixer",
       videoId: "eJAOKcv-Jxw",
+      downloads: [
+        { kind: "code", label: "Dev Session 5 source code (.zip)", href: "/series/rockstorm/development-session-5/rockstorm-dev-session-5.zip", size: "2.9 MB" },
+      ],
     },
   ],
 };
