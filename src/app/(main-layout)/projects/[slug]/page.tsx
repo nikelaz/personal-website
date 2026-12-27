@@ -40,6 +40,8 @@ const seoTitle = (project: Project) => {
       return "Voice Ready - Spoken Audio Processing App";
     case "zenith":
       return "Zenith - Native LLM Harness Orchestrator";
+    case "rockstorm":
+      return "Rockstorm — Handmade 2D Space Combat Game";
     default:
       return project.name;
   }

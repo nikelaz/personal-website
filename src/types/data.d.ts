@@ -35,6 +35,7 @@ type ProjectCategory =
   | "Rust"
   | "C++"
   | "Graphics"
+  | "Game Development"
   | "Libraries"
   | "Developer Tools"
   | "Distributed Systems"

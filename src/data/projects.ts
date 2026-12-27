@@ -6,8 +6,10 @@ import esvg from "./projects/esvg";
 import retrievalKit from "./projects/retrieval-kit";
 import voiceReady from "./projects/voice-ready";
 import zenith from "./projects/zenith";
+import rockstorm from "./projects/rockstorm";
 
 const projects: Project[] = [
+  rockstorm,
   machina,
   ctldash,
   budgetWarden,

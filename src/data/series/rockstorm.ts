@@ -34,6 +34,12 @@ const rockstorm: Series = {
       videoId: "pxN0VFIy-rc",
     },
     {
+      track: "episode",
+      number: 4,
+      title: "Building My Own Game Engine: The Renderer Challenge",
+      videoId: "pXAEOVWDKHc",
+    },
+    {
       track: "design-session",
       number: 1,
       title: "Creating My First Game Asset in Figma",
@@ -74,6 +80,12 @@ const rockstorm: Series = {
       downloads: [
         { kind: "code", label: "Dev Session 4 source code (.zip)", href: "/series/rockstorm/development-session-4/rockstorm-dev-session-4.zip", size: "9 KB" },
       ],
+    },
+    {
+      track: "development-session",
+      number: 5,
+      title: "Building a Game Audio System with SDL_mixer",
+      videoId: "eJAOKcv-Jxw",
     },
   ],
 };

@@ -1,5 +1,21 @@
 const videos: Video[] = [
   {
+    id: "pXAEOVWDKHc",
+    title: "Building My Own Game Engine: The Renderer Challenge",
+    summary: "Recaps Rockstorm's engine progress and explores what a custom 2D renderer needs for lighting and materials, including how to choose and prototype a graphics API.",
+    tags: ["Game Dev", "Making Rockstorm", "Episode 4"],
+    date: "2026-12-26",
+    duration: "PT12M49S",
+  },
+  {
+    id: "eJAOKcv-Jxw",
+    title: "Building a Game Audio System with SDL_mixer",
+    summary: "Builds Rockstorm's audio layer in Odin with SDL_mixer, adding a shooting action that triggers a sound effect and support for switching and looping background music.",
+    tags: ["Game Dev", "Making Rockstorm", "Dev Session 5"],
+    date: "2026-12-23",
+    duration: "PT56M9S",
+  },
+  {
     id: "cUdJcBb81-o",
     title: "Abstracting SDL: Platform and Renderer Layers",
     summary: "Abstracts SDL3 behind Rockstorm's platform and renderer layers in Odin, adding window and renderer initialization, result codes, logging, and error handling.",

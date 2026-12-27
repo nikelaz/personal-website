@@ -78,7 +78,7 @@ const Home = () => {
         </section>
         <section className="flex flex-col gap-6 pt-8 sm:pt-13">
           <h2>Selected Projects</h2>
-          <p className="-mt-4">Native applications, systems software, graphics tools, and Rust/C++ libraries.</p>
+          <p className="-mt-4">Native applications, systems software, graphics tools, Rust/C++ libraries, and game development.</p>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
             {getFeaturedProjects().slice(0, 4).map((project, index) => (
               <ProjectCard key={project.slug} project={project} eager={index < 4} />
